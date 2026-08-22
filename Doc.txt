@@ -1,0 +1,2 @@
+ok, so while the skybox was made by me, the movement. controls were taken from here https://github.com/LegionGames/FirstPersonController/blob/main/Scripts/Player.gd
+though i did disable gravity as of writing this in 22.8.2026
